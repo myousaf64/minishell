@@ -2,7 +2,8 @@
 minishell
 
 # Project based
-
+smart_malloc.c
+mem.h
 
 ### Git ###
 .gitignore
