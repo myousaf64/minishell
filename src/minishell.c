@@ -3,23 +3,20 @@
 int	main(int ac, char **av)
 {
 	char	*user_input;
-	// char	**command;
-	char	*command;
+	// char	**command; // will run the command
+	char	*temp_cmd; // temp char *temp_cmd
 
-	// if(ft_isdigit(3))
-	// 	printf("lift is working\n\n");
 	if (1 < ac)
-		return (printf("%s: %s: is a file or a directory", av[0], av[1]), 126); // minishell does not take args	
+		return (printf("%s: %s: is a file or a directory", av[0], av[1]), 126); // minishell does not take args
 	while (1)
 	{
 		user_input = readline("minishell-v1$ ");
 		if (!user_input)
 			return (perror("user input error"), 126);
 		printf ("\tuser_input: {%s}\n", user_input);
-		command = parse_single(user_input);
-		// command = parse(user_input);
+		temp_cmd = parse_single(user_input);
 
-		printf ("\tcommand: {%s}\n", command);
+		printf ("\ttemp_cmd: {%s}\n", temp_cmd);
 		free (user_input);
 	}
 	return (0);
