@@ -4,6 +4,7 @@ minishell
 # Project based
 smart_malloc.c
 mem.h
+libft
 
 ### Git ###
 .gitignore
