@@ -1,13 +1,21 @@
-# baking_classes
-uncle and aunties
+# minishell
 
-<!-- TODO we should handle memory leaks when a signal is sent to the program (minishell) -->
-<!-- TODO (write your own TODO list here) -->
-<!-- TODO (write your own TODO list here) -->
-<!-- TODO (write your own TODO list here) -->
+A small shell in C: parsing, expansion, pipes, redirections, signal handling and a
+set of builtins. This is the solo version. A 42 Abu Dhabi project.
 
-<!-- program checks if there are more than one command-line argument (1 < ac), and if so, it prints an error message about the program not taking arguments (minishell does not take args) and returns 126 -->
+## Status
 
-<!-- we use a hypothetical readline function to read user input into user_input This function simulates reading a line of input from the user -->
+Incomplete. The source layout is in place (`src/parse`, `src/exec`,
+`src/builtin`, plus the vendored `libft/`), but the top-level `Makefile` is empty
+and five `.c` files have no content, so this does not build as it stands.
 
-<!-- After obtaining user_input, we intend to parse this input to extract a command (command) that the shell will execute -->
+Two finished versions built with classmates:
+
+- [symmetrical-carnival-minishell](https://github.com/myousaf64/symmetrical-carnival-minishell)
+- [baking_classes_minishell](https://github.com/myousaf64/baking_classes_minishell)
+
+## To make it build
+
+Write the top-level `Makefile` to compile `src/**/*.c` against `inc/` and link
+`libft/libft.a`. `baking_classes_minishell/Makefile` is a working reference for
+the same layout.
