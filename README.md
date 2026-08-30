@@ -7,15 +7,18 @@ set of builtins. This is the solo version. A 42 Abu Dhabi project.
 
 Incomplete. The source layout is in place (`src/parse`, `src/exec`,
 `src/builtin`, plus the vendored `libft/`), but the top-level `Makefile` is empty
-and five `.c` files have no content, so this does not build as it stands.
+and six tracked files have no content, so this does not build as it stands.
 
 Two finished versions built with classmates:
 
 - [symmetrical-carnival-minishell](https://github.com/myousaf64/symmetrical-carnival-minishell)
 - [baking_classes_minishell](https://github.com/myousaf64/baking_classes_minishell)
 
-## To make it build
+## TODO
 
-Write the top-level `Makefile` to compile `src/**/*.c` against `inc/` and link
-`libft/libft.a`. `baking_classes_minishell/Makefile` is a working reference for
-the same layout.
+- [ ] Write the top-level `Makefile`. It is empty, so nothing builds.
+      `baking_classes_minishell/Makefile` is a working reference for this layout.
+- [ ] Fill the six empty files: `inc/exec.h`, `src/builtin/cd.c`,
+      `src/builtin/env.c`, `src/builtin/exit.c`, `src/builtin/export.c`,
+      `src/builtin/unset.c`.
+- [ ] Build with `-Wall -Wextra -Werror` and check for leaks.
