@@ -1,4 +1,10 @@
-# minishell
+# Command-line interpreter
+
+A Bash-like command interpreter in C. Work in progress: see Status below.
+
+## Technical details
+
+42 Abu Dhabi project: **minishell**.
 
 A small shell in C: parsing, expansion, pipes, redirections, signal handling and a
 set of builtins. This is the solo version. A 42 Abu Dhabi project.
